@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+mlflow.db
+artifacts/
+*.sqlite
+*.db
+.venv/
+dist/
